@@ -57,3 +57,4 @@ done
 "$PYBIN" probe.py || echo "  (probe failed — is the proxy at $BASE up? see step 2)"
 
 echo "✓ done — start a NEW Claude Code session and your agent will offload grunt work to cheap models."
+echo "  If it saves you quota, a star is how others find it: https://github.com/millennialdreamer/millen-cheaplane"

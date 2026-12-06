@@ -384,3 +384,21 @@ Issues and PRs welcome — it's ~370 lines of single-file Python with no heavy d
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+<!-- more-from-author:start -->
+
+## If it helped
+
+A ⭐ on [millen-cheaplane](https://github.com/millennialdreamer/millen-cheaplane) is how other people find it. Questions, ideas, or what you made with it: [open a discussion](https://github.com/millennialdreamer/millen-cheaplane/discussions).
+
+More from the same author:
+
+- [millen-prism](https://github.com/millennialdreamer/millen-prism): rank social posts by save-rate instead of likes (Xiaohongshu, Bilibili, Douyin)
+- [millen-reels](https://github.com/millennialdreamer/millen-reels): three skills that make a short explainer video: structure, video, music
+- [millen-plotreel](https://github.com/millennialdreamer/millen-plotreel): story structure and voiceover, line by line, from a one-line idea
+- [millen-vfreel](https://github.com/millennialdreamer/millen-vfreel): a news topic in, a sourced vertical explainer video out (Remotion)
+- [millen-tunereel](https://github.com/millennialdreamer/millen-tunereel): score a video with music that already exists
+- [millen-mirage](https://github.com/millennialdreamer/millen-mirage): know when your browser automation is being throttled, before you are banned
+- [millen-projtree](https://github.com/millennialdreamer/millen-projtree): break teams, goals and projects into trees where every node answers the same questions
+
+<!-- more-from-author:end -->
