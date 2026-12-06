@@ -13,6 +13,8 @@
 ![Deps](https://img.shields.io/badge/deps-just%20mcp-lightgrey)
 ![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen)
 
+<a href="https://glama.ai/mcp/servers/millennialdreamer/millen-cheaplane"><img width="380" height="200" src="https://glama.ai/mcp/servers/millennialdreamer/millen-cheaplane/badge" alt="millen-cheaplane MCP server" /></a>
+
 <!-- mcp-name: io.github.millennialdreamer/cheaplane -->
 
 Cheaplane is a tiny single-file MCP server (~370 lines, stdlib + `mcp` only) that gives your main agent — e.g. **Claude Code on a Max subscription** — one extra tool: **`delegate`**. Your agent keeps doing the thinking (planning, architecture, final review) and hands *replaceable grunt work* — boilerplate code, formatting, translation, summarizing long docs — to cheap models behind a local [LiteLLM](https://github.com/BerriAI/litellm) proxy (DeepSeek, Kimi, Qwen, …). Think of it as **a cheap intern for your premium agent** — it churns out the boring parts while you keep thinking.
