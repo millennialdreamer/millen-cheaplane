@@ -6,7 +6,8 @@
 - Fix: `savings()` skips ledger lines that are valid JSON but not an object instead of crashing.
 - Fix: aliases are case-insensitive on both sides; `{"Smart": ...}` in the model map now matches `model="smart"` and `model="SMART"`.
 - Add a test suite (`tests/`), a CI workflow with read-only permissions, and Dependabot updates for GitHub Actions.
-- README: how to install the skill in Claude Code, and how to install the latest version from GitHub while PyPI still serves 0.2.x.
+- README: how to install the skill in Claude Code.
+- Install from GitHub (`pip install git+https://github.com/millennialdreamer/millen-cheaplane`). New releases are no longer published to PyPI, which stays at 0.2.2; the PyPI publish workflow now runs only by hand.
 
 ## 0.3.0 — 2026-12-03
 

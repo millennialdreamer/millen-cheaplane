@@ -16,9 +16,9 @@ name: Publish to PyPI
 # io.github.millennialdreamer/* namespace from the OIDC token, and ownership of
 # the PyPI package is proven by the `mcp-name:` marker in README.md.
 
+# Paused: releases are no longer published to PyPI. Install from GitHub instead
+# (see README). Run by hand from the Actions tab only if PyPI publishing resumes.
 on:
-  release:
-    types: [published]
   workflow_dispatch:
 
 jobs:

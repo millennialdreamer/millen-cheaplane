@@ -1,6 +1,6 @@
 # Container image used by MCP registries (Glama, etc.) to boot the server and
 # introspect its tools. Nothing here is required for normal use — the usual path
-# is still `bash setup.sh` on the host, or `pip install cheaplane`.
+# is still `bash setup.sh` on the host, or `pip install git+https://github.com/millennialdreamer/millen-cheaplane`.
 #
 # The server speaks MCP over stdio and needs no network at start-up: delegated
 # calls go to an OpenAI-compatible proxy at DELEGATE_BASE_URL, which is only

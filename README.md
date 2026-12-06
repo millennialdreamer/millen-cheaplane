@@ -6,7 +6,6 @@
 
 > **Keep your premium subscription on the main thread. Offload the grunt work to cheap models — Cheaplane even picks the right one for you. Stop burning premium tokens on boilerplate.**
 
-[![PyPI](https://img.shields.io/pypi/v/cheaplane)](https://pypi.org/project/cheaplane/)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![MCP](https://img.shields.io/badge/MCP-compatible-purple)
@@ -110,21 +109,15 @@ bash setup.sh                                 # deps + register MCP + reminder h
 
 <p align="center"><img src="assets/setup.png" alt="bash setup.sh — installs deps, registers the MCP server with Claude Code, installs the reminder hook, and verifies the chain end-to-end" width="760"></p>
 
-**Prefer a package?** Cheaplane is on PyPI — no clone, no path to hard-code:
+**Prefer a package?** Install it straight from GitHub — no clone, no path to hard-code:
 
 ```bash
-pip install cheaplane          # or: uvx cheaplane  /  pipx install cheaplane
+pip install git+https://github.com/millennialdreamer/millen-cheaplane
+# or: uvx --from git+https://github.com/millennialdreamer/millen-cheaplane cheaplane
 claude mcp add delegate cheaplane
 ```
 
 You still want the proxy from step 1 below, and the [reminder hook](#make-your-agent-actually-use-it) is worth it — that part needs the repo.
-
-> **PyPI lags behind `main`.** `pip install cheaplane` currently installs the older 0.2.x release from PyPI; the features listed under 0.3.0 in the [changelog](CHANGELOG.md) (user-defined routing among them) arrive there with the next publish. To get the latest now, install from GitHub:
->
-> ```bash
-> pip install git+https://github.com/millennialdreamer/millen-cheaplane
-> claude mcp add delegate cheaplane
-> ```
 
 **Install the skill in Claude Code.** The MCP server gives your agent the tools; the skill ([`SKILL.md`](SKILL.md)) teaches it *when* to use them. Install it with the Skills CLI (works for Claude Code, Codex, Cursor, Gemini CLI and other agents it supports):
 
@@ -163,17 +156,17 @@ litellm --config litellm.yaml        # serves http://localhost:4000
 
 That `model_name: deepseek` lines up with Cheaplane's default alias, so it works out of the box. (`deepseek` is a built-in LiteLLM provider — no `api_base` needed; you'd add one only for a custom or self-hosted endpoint.) Already have an OpenAI-compatible endpoint (LiteLLM, OpenRouter, Ollama, vLLM…)? Skip this and just point `DELEGATE_BASE_URL` at it.
 
-**2. Install Cheaplane** — from PyPI, or from a clone if you also want the reminder hook and `probe.py`:
+**2. Install Cheaplane** — with pip straight from GitHub, or from a clone if you also want the reminder hook and `probe.py`:
 
 ```bash
-pip install cheaplane        # installs a `cheaplane` command; that's the whole install
+pip install git+https://github.com/millennialdreamer/millen-cheaplane   # installs a `cheaplane` command; that's the whole install
 ```
 ```bash
 git clone https://github.com/millennialdreamer/millen-cheaplane && cd millen-cheaplane
 uv sync     # or:  python -m venv .venv && .venv/bin/pip install mcp
 ```
 
-**3. Register it with your MCP client.** Installed from PyPI — the command is already on your `PATH`:
+**3. Register it with your MCP client.** Installed with pip — the command is already on your `PATH`:
 
 ```json
 {

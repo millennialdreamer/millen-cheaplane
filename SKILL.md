@@ -32,7 +32,7 @@ Spend your expensive reasoning only where judgment matters; hand the churn to so
 
 Three MCP tools: `delegate(task, model="auto", max_tokens=4000)` sends the task to a cheap model and returns its output; `list_models()` shows the aliases and the routing rules in effect; `savings()` shows how much premium quota delegation has kept off the main thread.
 
-If the tools are missing, the server is not installed: `pip install cheaplane` (or `uvx cheaplane`), then `claude mcp add delegate cheaplane`. It needs an OpenAI-compatible endpoint for the cheap models (`DELEGATE_BASE_URL`, default `http://localhost:4000`, e.g. a local LiteLLM proxy); see the README.
+If the tools are missing, the server is not installed: `pip install git+https://github.com/millennialdreamer/millen-cheaplane`, then `claude mcp add delegate cheaplane`. It needs an OpenAI-compatible endpoint for the cheap models (`DELEGATE_BASE_URL`, default `http://localhost:4000`, e.g. a local LiteLLM proxy); see the README.
 
 If a call returns text starting with `[delegate-error]`, it failed: read the message, then retry, switch model, or do it yourself.
 
